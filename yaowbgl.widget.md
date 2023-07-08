@@ -26,7 +26,7 @@ Getter and setter for the widget's position. If `x` and `y` are set, the positio
 - x:number - the old x position relative to the parent
 - y:number - the old y position relative to the parent
 
-## widget:x(x:nuber):number
+## widget:x([x:nuber]):number
 Getter and setter for the widget's x position. If `x` and is set, the position will be updated. Return the old or current position.
 
 **Parameters :**
@@ -35,7 +35,7 @@ Getter and setter for the widget's x position. If `x` and is set, the position w
 **Return :**
 - x:number - the old x position relative to the parent
 
-## widget:y(y:nuber):number
+## widget:y([y:nuber]):number
 Getter and setter for the widget's y position. If `y` and is set, the position will be updated. Return the old or current position.
 
 **Parameters :**
@@ -44,7 +44,7 @@ Getter and setter for the widget's y position. If `y` and is set, the position w
 **Return :**
 - y:number - the old y position relative to the parent
 
-## widget:z(z:number):number
+## widget:z([z:number]):number
 Getter and setter for the widget's z position. If `z` and is set, the position will be updated. Return the old or current position.
 
 **Parameters :**
@@ -72,7 +72,7 @@ Get the widget absolute position on screnn.
 - x:number - abosolute x position on screen
 - y:number - abosolute y position on screen
 
-## widget:width(width:number):number
+## widget:width([width:number]):number
 Getter and setter for the widget's width. If `width` and is set, the width will be updated. Return the old or current width.
 
 **Parameters :**
@@ -80,7 +80,7 @@ Getter and setter for the widget's width. If `width` and is set, the width will 
 **Return**
 - width:number - the widget's width
 
-## widget:height(height:number):number
+## widget:height([height:number]):number
 Getter and setter for the widget's width. If `width` and is set, the height will be updated. Return the old or current height.
 
 **Parameters :**
@@ -88,7 +88,7 @@ Getter and setter for the widget's width. If `width` and is set, the height will
 **Return**
 - height:number - the widget's height
 
-## widget:size(width:number, height:number):number,number
+## widget:size([width:number, height:number]):number,number
 Getter and setter for the widget's size. If `width` and `height` are set, the size will be updated. Return the old or current size.
 
 **Parameters :**
@@ -99,7 +99,7 @@ Getter and setter for the widget's size. If `width` and `height` are set, the si
 - width:number - the old width relative to the parent
 - height:number - the old height relative to the parent
 
-## widget:visible(value:boolean):boolean
+## widget:visible([value:boolean]):boolean
 Getter and setter for the widget's visibity. If `value` is set, the visibity will be updated. Return the old or current visibity.
 
 **Parameters :**
@@ -107,7 +107,7 @@ Getter and setter for the widget's visibity. If `value` is set, the visibity wil
 **Returns :**
 - visible:boolean - the widget's visibity state
 
-## widget:enabled(value:boolean):boolean
+## widget:enabled([value:boolean]):boolean
 Getter and setter for the widget's enabled state. If `value` is set, the enabled state will be updated. Return the old or current enabled state.
 
 **Parameters :**
