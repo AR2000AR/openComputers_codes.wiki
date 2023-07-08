@@ -10,4 +10,4 @@ Getter and setter for the widget's background color. If `backgroundColor` is set
 - backgroundColor:number - The background RGB color (eg 0x0000ff)
 
 **Return :**
-- backgrounColor
+- backgroundColor
