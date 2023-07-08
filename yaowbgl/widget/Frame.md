@@ -7,5 +7,5 @@ Basic widget container. At least one is needed to use widgets.
 - x:number - x position relative to the parent frame or absolute on screen if parentFrame is `nil`
 - y:number - y position relative to the parent frame or absolute on screen if parentFrame is `nil`
 
-**Retrun :**
+**Return :**
 - Frame

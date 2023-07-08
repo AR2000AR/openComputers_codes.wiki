@@ -1,5 +1,5 @@
 # *Widget*
-Absctract calss. The base for all widgets.
+Abstract class. The base for all widgets.
 
 ## Widget(parent:Frame, x:number,y:number):Widget
 
@@ -12,7 +12,7 @@ Absctract calss. The base for all widgets.
 - Widget - a Widget instance
 
 ## widget:getParent()
-**Retrun :**
+**Return :**
 - Frame - The frame the widget is in
 
 ## widget:position([x:number,y:number]):number,number
