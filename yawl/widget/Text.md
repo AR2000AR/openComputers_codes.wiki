@@ -1,4 +1,4 @@
-# Text(Widget)
+# Text([Widget](Widget))
 
 ## Text:new(parent:Frame,x:number,y:number,[text:string],foregroundColor:number):Text
 **Parameters :**

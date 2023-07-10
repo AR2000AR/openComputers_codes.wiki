@@ -1,4 +1,4 @@
-# Frame(Widget)
+# Frame([Widget](Widget))
 Basic widget container. At least one is needed to use widgets.
 
 ## Frame([parentFrame:Frame],[x:number,y:number]):Frame
