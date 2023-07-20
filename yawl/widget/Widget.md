@@ -119,7 +119,7 @@ Getter and setter for the widget's enabled state. If `value` is set, the enabled
 Getter and setter for  the function called when the widget is interacted with with the mouse. Return the old or current callback function when no arguments are given
 
 **Parameters :**
-- callback:function - `fun(self:Widget,...:any,eventsValues...:any)`
+- callback:function - `func(self:Widget,...:any,eventsValues...:any)`
 - ...:any - additional parameters to call the function with
 
 **Return :**
