@@ -2,6 +2,7 @@
 - [Frame](Frame)
 - [WidgetList](WidgetList)
 - [LinkedWidget](LinkedWidget)
+- [Border](Border)
 
 
 ## Widgets :
