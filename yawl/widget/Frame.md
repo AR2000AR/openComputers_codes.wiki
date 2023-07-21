@@ -19,11 +19,22 @@ Remove a widget from the Frame.
 **Parameters :**
 - child:Widget - the widget you want to remove
 
-## Rectangle:backgroundColor([backgroundColor:number])
-Getter and setter for the widget's background color. If `backgroundColor` is set, the background color will be updated. Return the old or background color.
+## frame:backgroundColor([backgroundColor:number])
+Getter and setter for the frame's background color. If `backgroundColor` is set, the background color will be updated. Return the old or background color.\
+Default is transparent.
 
 **Parameters :**
 - backgroundColor:number - The background RGB color (eg 0x0000ff)
 
 **Return :**
 - backgroundColor
+
+## frame:doubleTouchDelay(value)
+Getter and setter for the maximum delay between two consecutive `touch` event to trigger a `double_touch` event.\
+Default is 0.5s
+
+**Parameters :**
+- value:number - The delay in seconds
+
+**Return :**
+- value:number - the old or current delay
